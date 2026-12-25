@@ -1,0 +1,47 @@
+[
+  {
+    "id": "book-001",
+    "title": "Harry Potter Updated",
+    "author": "J.K. Rowling",
+    "year": 1997,
+    "isRead": true,
+    "createdAt": "2026-01-01T10:00:00.000Z",
+    "updatedAt": "2026-12-25T07:31:18.874Z"
+  },
+  {
+    "id": "book-002",
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "year": 1937,
+    "isRead": true,
+    "createdAt": "2026-01-02T10:00:00.000Z",
+    "updatedAt": "2026-12-25T07:31:35.959Z"
+  },
+  {
+    "id": "book-003",
+    "title": "1984",
+    "author": "George Orwell",
+    "year": 1949,
+    "isRead": true,
+    "createdAt": "2026-01-03T10:00:00.000Z",
+    "updatedAt": "2026-01-03T10:00:00.000Z"
+  },
+  {
+    "id": "book-004",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "year": 2008,
+    "isRead": false,
+    "createdAt": "2026-01-04T10:00:00.000Z",
+    "updatedAt": "2026-01-04T10:00:00.000Z"
+  },
+  {
+    "id": "a7d63b7a-047f-46a7-81c4-c9eb1910035d",
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "year": 1988,
+    "isRead": false,
+    "createdAt": "2026-12-25T07:30:48.580Z",
+    "updatedAt": "2026-12-25T07:30:48.580Z"
+  }
+]
